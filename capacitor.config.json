@@ -1,0 +1,8 @@
+{
+  "appId": "com.salontoken.app",
+  "appName": "सैलून टोकन",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#14110d"
+  }
+}
